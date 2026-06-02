@@ -20,7 +20,7 @@ import java.util.concurrent.TimeUnit
 @InstallIn(SingletonComponent::class)
 object RetrofitModule {
 
-    private const val BASE_URL = "https://proyectoapirest-n9a5.onrender.com/"
+    private const val BASE_URL = "https://proyectoapirest-n9a5.onrender.com/"//APIREST JSON
 
     @Provides
     @Singleton

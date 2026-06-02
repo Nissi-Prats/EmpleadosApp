@@ -8,7 +8,7 @@ import com.example.empleadosapp.data.local.entity.EmpleadoEntity
 import kotlinx.coroutines.flow.Flow
 
 @Dao
-interface EmpleadoDao {
+interface EmpleadoDao {//emplados
 
     @Query("SELECT * FROM empleados ORDER BY id DESC")
     fun getEmpleados(): Flow<List<EmpleadoEntity>>

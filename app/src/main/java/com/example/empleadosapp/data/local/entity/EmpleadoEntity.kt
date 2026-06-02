@@ -5,15 +5,9 @@ import androidx.room.PrimaryKey
 
 @Entity(tableName = "empleados")
 data class EmpleadoEntity(
-
-    @PrimaryKey
-    val id: Int,
-
+    @PrimaryKey val id: Int,
     val nombre: String,
-
     val apellido: String,
-
     val puesto: String,
-
     val salario: Int
 )

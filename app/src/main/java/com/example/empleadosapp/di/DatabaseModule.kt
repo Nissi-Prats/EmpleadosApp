@@ -1,3 +1,4 @@
+
 package com.example.empleadosapp.di
 
 import android.content.Context
@@ -17,10 +18,7 @@ object DatabaseModule {
 
     @Provides
     @Singleton
-    fun provideDatabase(
-        @ApplicationContext context: Context
-    ): EmpleadoDatabase {
-
+    fun provideDatabase(@ApplicationContext context: Context): EmpleadoDatabase {
         return Room.databaseBuilder(
             context,
             EmpleadoDatabase::class.java,
@@ -30,10 +28,7 @@ object DatabaseModule {
 
     @Provides
     @Singleton
-    fun provideEmpleadoDao(
-        database: EmpleadoDatabase
-    ): EmpleadoDao {
-
+    fun provideEmpleadoDao(database: EmpleadoDatabase): EmpleadoDao {
         return database.empleadoDao()
     }
 }

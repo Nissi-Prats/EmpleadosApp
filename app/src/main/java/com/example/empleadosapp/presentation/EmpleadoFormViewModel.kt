@@ -23,7 +23,7 @@
         private val _error = MutableStateFlow<String?>(null)
         val error = _error.asStateFlow()
 
-        fun agregarEmpleadoYUsuario(
+        fun agregarEmpleadoYUsuario(//para agregar empleados
             nombre: String, apellido: String, puesto: String, salario: Int,
             correo: String, contrasena: String, rol: String
         ) {

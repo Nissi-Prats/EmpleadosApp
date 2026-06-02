@@ -56,19 +56,6 @@ class EmpleadoViewModel @Inject constructor(
         sincronizar()
     }
 
-    /*fun sincronizar() {
-        viewModelScope.launch {
-            _isLoading.value = true
-            try {
-                repository.sincronizarEmpleadosRemotos()
-                _error.value = null
-            } catch (e: Exception) {
-                _error.value = "Sin conexión a internet. Mostrando cache offline."
-            } finally {
-                _isLoading.value = false
-            }
-        }
-    }*/
 
     fun sincronizar(mostrarAviso: Boolean = false) {
         viewModelScope.launch {
